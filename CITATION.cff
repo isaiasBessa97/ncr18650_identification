@@ -1,9 +1,18 @@
-@article{ValenteDeBessa2026,
-  author = {Valente de Bessa, Isaias and Coutinho, Daniel and Salvado Robalo, Tomas},
-  doi = {10.1007/s40313-026-01248-y},
-  journal = {{Journal of Control, Automation and Electrical Systems}},
-  pages = {297--316},
-  title = {{Robust Nonlinear Observer Design with Learning Applied to SOC Estimation in Li-Ion Batteries}},
-  volume = {37},
-  year = {2026}
-}
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+preferred-citation:
+  type: article
+  authors:
+  - family-names: "Valente de Bessa",
+    given-names: "Isaias"
+  - family-names: "Coutinho",
+    given-names: "Daniel"
+  - family-names: "Salvado Robalo",
+    given-names: "Tomas"
+  doi: "10.0000/00000"
+  journal: "Journal of Control, Automation and Electrical Systems"
+  start: 297 # First page number
+  end: 316 # Last page number
+  title: "Robust Nonlinear Observer Design with Learning Applied to SOC Estimation in Li-Ion Batteries"
+  volume: 37
+  year: 2026
