@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this dataset, please cite it as below."
+message: "If you use the datasets here in this repository, please cite the main paper as below."
 preferred-citation:
   type: article
   authors:
