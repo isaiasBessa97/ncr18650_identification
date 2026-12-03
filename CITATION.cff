@@ -3,16 +3,16 @@ message: "If you use this dataset, please cite it as below."
 preferred-citation:
   type: article
   authors:
-  - family-names: "Valente de Bessa",
-    given-names: "Isaias"
-  - family-names: "Coutinho",
-    given-names: "Daniel"
-  - family-names: "Salvado Robalo",
-    given-names: "Tomas"
-  doi: "10.0000/00000"
+    - family-names: "Valente de Bessa"
+      given-names: "Isaias"
+    - family-names: "Coutinho"
+      given-names: "Daniel"
+    - family-names: "Salvado Robalo"
+      given-names: "Tomas"
+  doi: "10.1007/s40313-026-01248-y"
   journal: "Journal of Control, Automation and Electrical Systems"
-  start: 297 # First page number
-  end: 316 # Last page number
+  start: 297
+  end: 316
   title: "Robust Nonlinear Observer Design with Learning Applied to SOC Estimation in Li-Ion Batteries"
   volume: 37
   year: 2026
